@@ -1,0 +1,229 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "firstname": "Sarvar",
+            "lastname": "Komilov",
+            "developer": "Frontend",
+            "age": 22,
+            "job": "student"
+        },
+        {
+            "id": 2,
+            "firstname": "Aziz",
+            "lastname": "Karimov",
+            "developer": "Frontend",
+            "age": 21,
+            "job": "student"
+        },
+        {
+            "id": 3,
+            "firstname": "Jasur",
+            "lastname": "Abdullayev",
+            "developer": "Backend",
+            "age": 23,
+            "job": "student"
+        },
+        {
+            "id": 4,
+            "firstname": "Bekzod",
+            "lastname": "Tursunov",
+            "developer": "Fullstack",
+            "age": 24,
+            "job": "student"
+        },
+        {
+            "id": 5,
+            "firstname": "Dilshod",
+            "lastname": "Qodirov",
+            "developer": "Frontend",
+            "age": 20,
+            "job": "student"
+        },
+        {
+            "id": 6,
+            "firstname": "Sardor",
+            "lastname": "Nazarov",
+            "developer": "Backend",
+            "age": 22,
+            "job": "student"
+        },
+        {
+            "id": 7,
+            "firstname": "Farrux",
+            "lastname": "Ismoilov",
+            "developer": "Frontend",
+            "age": 21,
+            "job": "student"
+        },
+        {
+            "id": 8,
+            "firstname": "Islom",
+            "lastname": "Yuldashev",
+            "developer": "Fullstack",
+            "age": 25,
+            "job": "student"
+        },
+        {
+            "id": 9,
+            "firstname": "Murod",
+            "lastname": "Sobirov",
+            "developer": "Backend",
+            "age": 23,
+            "job": "student"
+        },
+        {
+            "id": 10,
+            "firstname": "Akmal",
+            "lastname": "Rahmonov",
+            "developer": "Frontend",
+            "age": 22,
+            "job": "student"
+        },
+        {
+            "id": 11,
+            "firstname": "Temur",
+            "lastname": "Aliyev",
+            "developer": "Backend",
+            "age": 24,
+            "job": "student"
+        },
+        {
+            "id": 12,
+            "firstname": "Jamshid",
+            "lastname": "Ortiqov",
+            "developer": "Frontend",
+            "age": 21,
+            "job": "student"
+        },
+        {
+            "id": 13,
+            "firstname": "Shahzod",
+            "lastname": "Mirzayev",
+            "developer": "Fullstack",
+            "age": 26,
+            "job": "student"
+        },
+        {
+            "id": 14,
+            "firstname": "Rustam",
+            "lastname": "Hamidov",
+            "developer": "Backend",
+            "age": 25,
+            "job": "student"
+        },
+        {
+            "id": 15,
+            "firstname": "Anvar",
+            "lastname": "Eshonqulov",
+            "developer": "Frontend",
+            "age": 20,
+            "job": "student"
+        },
+        {
+            "id": 16,
+            "firstname": "Bobur",
+            "lastname": "Usmonov",
+            "developer": "Fullstack",
+            "age": 27,
+            "job": "student"
+        },
+        {
+            "id": 17,
+            "firstname": "Oybek",
+            "lastname": "Mamatov",
+            "developer": "Frontend",
+            "age": 22,
+            "job": "student"
+        },
+        {
+            "id": 18,
+            "firstname": "Sherzod",
+            "lastname": "Qurbonov",
+            "developer": "Backend",
+            "age": 24,
+            "job": "student"
+        },
+        {
+            "id": 19,
+            "firstname": "Ulugbek",
+            "lastname": "Salimov",
+            "developer": "Frontend",
+            "age": 23,
+            "job": "student"
+        },
+        {
+            "id": 20,
+            "firstname": "Kamron",
+            "lastname": "Toirov",
+            "developer": "Fullstack",
+            "age": 26,
+            "job": "student"
+        }
+    ],
+    "teachers": [
+        {
+            "id": 1,
+            "firstname": "Hamidullo",
+            "lastname": "Abdullayev",
+            "developer": "Frontend",
+            "age": 23,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 2,
+            "firstname": "Alisher",
+            "lastname": "Karimov",
+            "developer": "Backend",
+            "age": 28,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 3,
+            "firstname": "Sherzod",
+            "lastname": "Toshpulatov",
+            "developer": "Fullstack",
+            "age": 30,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 4,
+            "firstname": "Javohir",
+            "lastname": "Islomov",
+            "developer": "Frontend",
+            "age": 26,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 5,
+            "firstname": "Odiljon",
+            "lastname": "Rahmonov",
+            "developer": "Backend",
+            "age": 29,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 6,
+            "firstname": "Sanjar",
+            "lastname": "Qodirov",
+            "developer": "Fullstack",
+            "age": 31,
+            "isTeacher": true,
+            "job": "teacher"
+        },
+        {
+            "id": 7,
+            "firstname": "Doston",
+            "lastname": "Nazarov",
+            "developer": "Frontend",
+            "age": 27,
+            "isTeacher": true,
+            "job": "teacher"
+        }
+    ]
+}
