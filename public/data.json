@@ -1,229 +1,278 @@
-{
-    "students": [
-        {
-            "id": 1,
-            "firstname": "Sarvar",
-            "lastname": "Komilov",
-            "developer": "Frontend",
-            "age": 22,
-            "job": "student"
-        },
-        {
-            "id": 2,
-            "firstname": "Aziz",
-            "lastname": "Karimov",
-            "developer": "Frontend",
-            "age": 21,
-            "job": "student"
-        },
-        {
-            "id": 3,
-            "firstname": "Jasur",
-            "lastname": "Abdullayev",
-            "developer": "Backend",
-            "age": 23,
-            "job": "student"
-        },
-        {
-            "id": 4,
-            "firstname": "Bekzod",
-            "lastname": "Tursunov",
-            "developer": "Fullstack",
-            "age": 24,
-            "job": "student"
-        },
-        {
-            "id": 5,
-            "firstname": "Dilshod",
-            "lastname": "Qodirov",
-            "developer": "Frontend",
-            "age": 20,
-            "job": "student"
-        },
-        {
-            "id": 6,
-            "firstname": "Sardor",
-            "lastname": "Nazarov",
-            "developer": "Backend",
-            "age": 22,
-            "job": "student"
-        },
-        {
-            "id": 7,
-            "firstname": "Farrux",
-            "lastname": "Ismoilov",
-            "developer": "Frontend",
-            "age": 21,
-            "job": "student"
-        },
-        {
-            "id": 8,
-            "firstname": "Islom",
-            "lastname": "Yuldashev",
-            "developer": "Fullstack",
-            "age": 25,
-            "job": "student"
-        },
-        {
-            "id": 9,
-            "firstname": "Murod",
-            "lastname": "Sobirov",
-            "developer": "Backend",
-            "age": 23,
-            "job": "student"
-        },
-        {
-            "id": 10,
-            "firstname": "Akmal",
-            "lastname": "Rahmonov",
-            "developer": "Frontend",
-            "age": 22,
-            "job": "student"
-        },
-        {
-            "id": 11,
-            "firstname": "Temur",
-            "lastname": "Aliyev",
-            "developer": "Backend",
-            "age": 24,
-            "job": "student"
-        },
-        {
-            "id": 12,
-            "firstname": "Jamshid",
-            "lastname": "Ortiqov",
-            "developer": "Frontend",
-            "age": 21,
-            "job": "student"
-        },
-        {
-            "id": 13,
-            "firstname": "Shahzod",
-            "lastname": "Mirzayev",
-            "developer": "Fullstack",
-            "age": 26,
-            "job": "student"
-        },
-        {
-            "id": 14,
-            "firstname": "Rustam",
-            "lastname": "Hamidov",
-            "developer": "Backend",
-            "age": 25,
-            "job": "student"
-        },
-        {
-            "id": 15,
-            "firstname": "Anvar",
-            "lastname": "Eshonqulov",
-            "developer": "Frontend",
-            "age": 20,
-            "job": "student"
-        },
-        {
-            "id": 16,
-            "firstname": "Bobur",
-            "lastname": "Usmonov",
-            "developer": "Fullstack",
-            "age": 27,
-            "job": "student"
-        },
-        {
-            "id": 17,
-            "firstname": "Oybek",
-            "lastname": "Mamatov",
-            "developer": "Frontend",
-            "age": 22,
-            "job": "student"
-        },
-        {
-            "id": 18,
-            "firstname": "Sherzod",
-            "lastname": "Qurbonov",
-            "developer": "Backend",
-            "age": 24,
-            "job": "student"
-        },
-        {
-            "id": 19,
-            "firstname": "Ulugbek",
-            "lastname": "Salimov",
-            "developer": "Frontend",
-            "age": 23,
-            "job": "student"
-        },
-        {
-            "id": 20,
-            "firstname": "Kamron",
-            "lastname": "Toirov",
-            "developer": "Fullstack",
-            "age": 26,
-            "job": "student"
-        }
-    ],
-    "teachers": [
-        {
-            "id": 1,
-            "firstname": "Hamidullo",
-            "lastname": "Abdullayev",
-            "developer": "Frontend",
-            "age": 23,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 2,
-            "firstname": "Alisher",
-            "lastname": "Karimov",
-            "developer": "Backend",
-            "age": 28,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 3,
-            "firstname": "Sherzod",
-            "lastname": "Toshpulatov",
-            "developer": "Fullstack",
-            "age": 30,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 4,
-            "firstname": "Javohir",
-            "lastname": "Islomov",
-            "developer": "Frontend",
-            "age": 26,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 5,
-            "firstname": "Odiljon",
-            "lastname": "Rahmonov",
-            "developer": "Backend",
-            "age": 29,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 6,
-            "firstname": "Sanjar",
-            "lastname": "Qodirov",
-            "developer": "Fullstack",
-            "age": 31,
-            "isTeacher": true,
-            "job": "teacher"
-        },
-        {
-            "id": 7,
-            "firstname": "Doston",
-            "lastname": "Nazarov",
-            "developer": "Frontend",
-            "age": 27,
-            "isTeacher": true,
-            "job": "teacher"
-        }
-    ]
+ {
+  "students": [
+    {
+      "id": 1,
+      "firstname": "Ali",
+      "lastname": "Karimov",
+      "age": 18,
+      "email": "ali.karimov@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "firstname": "Sardor",
+      "lastname": "Toshpulatov",
+      "age": 19,
+      "email": "sardor.tosh@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg",
+      "role": "student"
+    },
+    {
+      "id": 3,
+      "firstname": "Jasur",
+      "lastname": "Raxmonov",
+      "age": 20,
+      "email": "jasur.rax@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "role": "student"
+    },
+    {
+      "id": 4,
+      "firstname": "Akmal",
+      "lastname": "Sodiqov",
+      "age": 21,
+      "email": "akmal.sodiq@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg",
+      "role": "student"
+    },
+    {
+      "id": 5,
+      "firstname": "Bekzod",
+      "lastname": "Xudoyberdiyev",
+      "age": 22,
+      "email": "bekzod.xudo@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "student"
+    },
+    {
+      "id": 6,
+      "firstname": "Dilshod",
+      "lastname": "Ergashev",
+      "age": 18,
+      "email": "dilshod.erg@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "role": "student"
+    },
+    {
+      "id": 7,
+      "firstname": "Jamshid",
+      "lastname": "Yoqubov",
+      "age": 19,
+      "email": "jamshid.yoq@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg",
+      "role": "student"
+    },
+    {
+      "id": 8,
+      "firstname": "Aziz",
+      "lastname": "Mamatov",
+      "age": 20,
+      "email": "aziz.mamat@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg",
+      "role": "student"
+    },
+    {
+      "id": 9,
+      "firstname": "Islom",
+      "lastname": "Rustamov",
+      "age": 21,
+      "email": "islom.rus@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/9.jpg",
+      "role": "student"
+    },
+    {
+      "id": 10,
+      "firstname": "Temur",
+      "lastname": "Hakimov",
+      "age": 22,
+      "email": "temur.hak@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg",
+      "role": "student"
+    }
+  ],
+  "teachers": [
+    {
+      "id": 11,
+      "firstname": "Rustam",
+      "lastname": "Karimov",
+      "age": 35,
+      "email": "rustam.karimov@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 12,
+      "firstname": "Malika",
+      "lastname": "Raximova",
+      "age": 32,
+      "email": "malika.rax@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/12.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 13,
+      "firstname": "Sherzod",
+      "lastname": "Abdullayev",
+      "age": 38,
+      "email": "sherzod.abd@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 14,
+      "firstname": "Nodira",
+      "lastname": "Usmonova",
+      "age": 30,
+      "email": "nodira.usm@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/14.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 15,
+      "firstname": "Bekzod",
+      "lastname": "Rahmatov",
+      "age": 40,
+      "email": "bekzod.rah@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 16,
+      "firstname": "Dilnoza",
+      "lastname": "Xolmatova",
+      "age": 34,
+      "email": "dilnoza.xol@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/16.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 17,
+      "firstname": "Jahongir",
+      "lastname": "Sobirov",
+      "age": 36,
+      "email": "jahongir.sob@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 18,
+      "firstname": "Shahnoza",
+      "lastname": "Qodirova",
+      "age": 33,
+      "email": "shahnoza.qod@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/18.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 19,
+      "firstname": "Ulugbek",
+      "lastname": "Sattorov",
+      "age": 41,
+      "email": "ulugbek.sat@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg",
+      "role": "teacher"
+    },
+    {
+      "id": 20,
+      "firstname": "Madina",
+      "lastname": "Tursunova",
+      "age": 29,
+      "email": "madina.tur@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/20.jpg",
+      "role": "teacher"
+    }
+  ],
+  "admins": [
+    {
+      "id": 21,
+      "firstname": "Aziz",
+      "lastname": "Karimov",
+      "age": 28,
+      "email": "aziz.karimov@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/21.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 22,
+      "firstname": "Laylo",
+      "lastname": "Ismoilova",
+      "age": 27,
+      "email": "laylo.ismoil@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/22.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 23,
+      "firstname": "Javlon",
+      "lastname": "Ergashev",
+      "age": 31,
+      "email": "javlon.erg@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/23.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 24,
+      "firstname": "Saida",
+      "lastname": "Raximova",
+      "age": 29,
+      "email": "saida.rax@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/24.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 25,
+      "firstname": "Kamol",
+      "lastname": "Yuldashev",
+      "age": 33,
+      "email": "kamol.yul@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/25.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 26,
+      "firstname": "Dilbar",
+      "lastname": "Sobirova",
+      "age": 30,
+      "email": "dilbar.sob@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/26.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 27,
+      "firstname": "Said",
+      "lastname": "Toshmatov",
+      "age": 34,
+      "email": "said.tosh@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/27.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 28,
+      "firstname": "Nigina",
+      "lastname": "Abdullayeva",
+      "age": 28,
+      "email": "nigina.abd@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/28.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 29,
+      "firstname": "Anvar",
+      "lastname": "Rahimov",
+      "age": 36,
+      "email": "anvar.rah@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/29.jpg",
+      "role": "admin"
+    },
+    {
+      "id": 30,
+      "firstname": "Zarina",
+      "lastname": "Usmonova",
+      "age": 32,
+      "email": "zarina.usm@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/30.jpg",
+      "role": "admin"
+    }
+  ]
 }

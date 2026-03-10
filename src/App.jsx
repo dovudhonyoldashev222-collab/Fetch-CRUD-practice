@@ -3,7 +3,7 @@ import './App.css'
 
 function App() {
   const [role, setRole] = useState('student')
-  const [data, setData] = useState({ students: [], teachers: [] })
+  const [data, setData] = useState({ students: [], teachers: [], admins: [] })
   const [search, setSearch] = useState('')
   const [sort, setSort] = useState({ key: null, dir: 'asc' })
   const [open, setOpen] = useState(false)
@@ -29,9 +29,10 @@ function App() {
         const res = await fetch('/data.json')
         if (!res.ok) throw new Error('no data.json')
         const json = await res.json()
-        setData({ students: json.students || [], teachers: json.teachers || [] })
+        setData({ students: json.students || [], teachers: json.teachers || [], admins: json.admins || [] })
         localStorage.setItem('students', JSON.stringify(json.students || []))
         localStorage.setItem('teachers', JSON.stringify(json.teachers || []))
+        localStorage.setItem('admins', JSON.stringify(json.admins || []))
       } catch (error) {
         console.error('Data fetch error:', error)
        //////
@@ -52,6 +53,7 @@ function App() {
         setData(initialData)
         localStorage.setItem('students', JSON.stringify(initialData.students))
         localStorage.setItem('teachers', JSON.stringify(initialData.teachers))
+        localStorage.setItem('admins', JSON.stringify(initialData.admins || []))
       } finally {
         setLoading(false)
       }
@@ -61,9 +63,10 @@ function App() {
   useEffect(() => {
     localStorage.setItem('students', JSON.stringify(data.students))
     localStorage.setItem('teachers', JSON.stringify(data.teachers))
+    localStorage.setItem('admins', JSON.stringify(data.admins))
   }, [data])
 
-  const activeList = role === 'teacher' ? data.teachers : data.students
+  const activeList = role === 'teacher' ? data.teachers : role === 'admin' ? data.admins : data.students
 
   const rows = useMemo(() => {
     let arr = [...activeList]
@@ -88,7 +91,7 @@ function App() {
   }, [activeList, search, sort])
 
   function roleLabel() {
-    return role === 'teacher' ? 'Teacher' : 'Student'
+    return role === 'teacher' ? 'Teacher' : role === 'admin' ? 'Admin' : 'Student'
   }
 
   function devClass(dev) {
@@ -132,6 +135,7 @@ function App() {
   function onDelete(id) {
     const list = activeList.filter(x => x.id !== id)
     if (role === 'teacher') setData(d => ({ ...d, teachers: list }))
+    else if (role === 'admin') setData(d => ({ ...d, admins: list }))
     else setData(d => ({ ...d, students: list }))
   }
 
@@ -155,12 +159,13 @@ function App() {
       lastname: form.lastname.trim(),
       developer: form.developer || '', // Bo'sh bo'lishi mumkin
       age: form.age ? parseInt(form.age, 10) : null, // Bo'sh bo'lishi mumkin
-      job: role === 'teacher' ? 'teacher' : 'student'
+      job: role === 'teacher' ? 'teacher' : role === 'admin' ? 'admin' : 'student'
     }
     let list = activeList
     if (editing) list = list.map(x => (x.id === editing.id ? { ...x, ...payload } : x))
     else list = list.concat(payload)
     if (role === 'teacher') setData(d => ({ ...d, teachers: list }))
+    else if (role === 'admin') setData(d => ({ ...d, admins: list }))
     else setData(d => ({ ...d, students: list }))
     setOpen(false)
     setEditing(null)
@@ -193,7 +198,7 @@ function App() {
       )}
 
       <div className="table-header">
-        <h2>Students List</h2>
+        <h2>{roleLabel()}s List</h2>
         <div className="header-actions">
           <div className="searchByUser">
             <button className={role === 'student' ? 'active' : ''} onClick={() => setRole('student')}>
@@ -201,6 +206,9 @@ function App() {
             </button>
             <button className={role === 'teacher' ? 'active' : ''} onClick={() => setRole('teacher')}>
               Teacher
+            </button>
+            <button className={role === 'admin' ? 'active' : ''} onClick={() => setRole('admin')}>
+              Admin
             </button>
           </div>
           <input type="search" placeholder="Search..." value={search} onChange={e => setSearch(e.target.value)} />
@@ -214,6 +222,7 @@ function App() {
         <thead>
           <tr>
             <th>ID</th>
+            <th>Image</th>
             <th className={'sortable' + (sort.key === 'firstname' ? ' active' : '')} onClick={() => onSort('firstname')}>
               Firstname <span className="sort-icons"> ▲ ▼ </span>
             </th>
@@ -233,7 +242,7 @@ function App() {
         <tbody>
           {rows.length === 0 ? (
             <tr className="empty-state">
-              <td colSpan="7">
+              <td colSpan="8">
                 <div className="empty">
                   <div className="empty-icon">
                     <svg
@@ -262,6 +271,13 @@ function App() {
             rows.map(x => (
               <tr key={x.id}>
                 <td>{x.id ?? '-'}</td>
+                <td className="image-cell">
+                  {x.image ? (
+                    <img src={x.image} alt={`${x.firstname} ${x.lastname}`} className="user-image" />
+                  ) : (
+                    <div className="no-image">No Image</div>
+                  )}
+                </td>
                 <td>{x.firstname || '-'}</td>
                 <td>{x.lastname || '-'}</td>
                 <td className={devClass(x.developer)}>{x.developer || '-'}</td>
@@ -287,7 +303,7 @@ function App() {
             <span className="close-modal" onClick={closeModal}>
               &times;
             </span>
-            <h3>{editing ? 'Edit Student' : 'Create Student'}</h3>
+            <h3>{editing ? `Edit ${roleLabel()}` : `Create ${roleLabel()}`}</h3>
             <div className={'form-error' + (Object.keys(errors).length ? ' active' : '')}>
               {Object.keys(errors).length
                 ? 'Formani to\'g\'ri to\'ldiring: barcha maydonlar majburiy, Age > 0 bo\'lishi kerak.'

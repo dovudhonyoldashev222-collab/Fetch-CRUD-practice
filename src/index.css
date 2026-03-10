@@ -49,6 +49,34 @@ body {
 }
 /* loading end */
 
+/* IMAGE STYLES */
+.image-cell {
+  text-align: center;
+  padding: 8px;
+}
+
+.user-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.no-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #6b7280;
+  margin: 0 auto;
+  border: 2px solid #e5e7eb;
+}
+
 /* MODAL BACKDROP */
 .modal-form {
   position: fixed;
